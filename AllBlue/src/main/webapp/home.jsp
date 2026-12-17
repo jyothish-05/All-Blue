@@ -491,7 +491,7 @@
                         <div class="anime-title">One Piece</div>
                         <div class="anime-meta">Shonen • Adventure • Sub | Dub</div>
                     </div>
-                    <a href="watch.jsp?id=1" class="watch-btn">Watch Now</a>
+                    <a href="WatchController?id=1" class="watch-btn">Watch Now</a>
                 </div>
             </article>
 
@@ -505,7 +505,7 @@
                         <div class="anime-title">Jujutsu Kaisen</div>
                         <div class="anime-meta">Action • Supernatural • Sub | Dub</div>
                     </div>
-                    <a href="watch.jsp?id=2" class="watch-btn">Watch Now</a>
+                    <a href="WatchController?id=2" class="watch-btn">Watch Now</a>
                 </div>
             </article>
 

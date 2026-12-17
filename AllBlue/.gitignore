@@ -1,1 +1,20 @@
-/build/
+# Demo videos
+*.mp4
+src/main/webapp/videos/
+
+# Compiled files and build folders
+*.class
+build/
+target/
+bin/
+
+# Eclipse metadata
+.metadata/
+.settings/
+.classpath
+.project
+
+# Logs and OS files
+*.log
+Thumbs.db
+.DS_Store
