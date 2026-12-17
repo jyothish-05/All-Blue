@@ -2,8 +2,10 @@ package com.allblue.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
+import java.sql.ResultSet;
 
 import com.allblue.model.Customer;
+import com.allblue.model.Login;
 import com.allblue.utility.DBconnection;
 
 public class CustomerDAO implements CustomerDAOinterface {
@@ -27,6 +29,29 @@ public class CustomerDAO implements CustomerDAOinterface {
 		}catch (Exception e) {
 			System.out.println(e);
 		}
+		return status;
+	}
+	
+	
+	public String SetCustomerByUsername(Login l) {
+		try {
+			con = DBconnection.getConnection();
+			PreparedStatement ps = con.prepareStatement("select * from customer where username = ? and password = ?");
+			ps.setString(1, l.getUsername());
+			ps.setString(2, l.getPassword());
+			
+			ResultSet rs = ps.executeQuery();
+			int count = 0;
+			while(rs.next()) {
+				count++;
+			}
+			if(count>0) {
+				status = "success";
+			}
+		}catch(Exception e) {
+			System.out.println(e);
+		}
+		
 		return status;
 	}
 
